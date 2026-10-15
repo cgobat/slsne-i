@@ -20,22 +20,24 @@ pip install slsne
 
 ## Attribution
 
-If you use slsne in your work, please cite [Gomez et al. 2024](https://ui.adsabs.harvard.edu/abs/2024arXiv240707946G):
+If you use slsne in your work, please cite [Gomez et al. 2024](https://ui.adsabs.harvard.edu/abs/2024MNRAS.535..471G):
 
 ```
-@ARTICLE{2024arXiv240707946G,
+@ARTICLE{2024MNRAS.535..471G,
        author = {{Gomez}, Sebastian and {Nicholl}, Matt and {Berger}, Edo and {Blanchard}, Peter K. and {Villar}, V. Ashley and {Rest}, Sofia and {Hosseinzadeh}, Griffin and {Aamer}, Aysha and {Ajay}, Yukta and {Athukoralalage}, Wasundara and {Coulter}, David C. and {Eftekhari}, Tarraneh and {Fiore}, Achille and {Franz}, Noah and {Fox}, Ori and {Gagliano}, Alexander and {Hiramatsu}, Daichi and {Howell}, D. Andrew and {Hsu}, Brian and {Karmen}, Mitchell and {Siebert}, Matthew R. and {K{\"o}nyves-T{\'o}th}, R{\'e}ka and {Kumar}, Harsh and {McCully}, Curtis and {Pellegrino}, Craig and {Pierel}, Justin and {Rest}, Armin and {Wang}, Qinan},
-        title = "{The Type I Superluminous Supernova Catalog I: Light Curve Properties, Models, and Catalog Description}",
-      journal = {arXiv e-prints},
+        title = "{The Type I superluminous supernova catalogue I: light-curve properties, models, and catalogue description}",
+      journal = {\mnras},
      keywords = {Astrophysics - High Energy Astrophysical Phenomena},
          year = 2024,
-        month = jul,
-          eid = {arXiv:2407.07946},
-        pages = {arXiv:2407.07946},
+        month = nov,
+       volume = {535},
+       number = {1},
+        pages = {471-515},
+          doi = {10.1093/mnras/stae2270},
 archivePrefix = {arXiv},
        eprint = {2407.07946},
  primaryClass = {astro-ph.HE},
-       adsurl = {https://ui.adsabs.harvard.edu/abs/2024arXiv240707946G},
+       adsurl = {https://ui.adsabs.harvard.edu/abs/2024MNRAS.535..471G},
       adsnote = {Provided by the SAO/NASA Astrophysics Data System}
 }
 ```
