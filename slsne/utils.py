@@ -32,7 +32,7 @@ cb_r = [0.862745, 0.078431, 0.235294, 1.]
 cite_map = {'CPCS': '2019CoSka..49..125Z',
             'Gaia': '2016pas..conf...65W',
             'MDS': '2020ApJ...905...94V',
-            'ThisWork': '2024arXiv240707946G',
+            'ThisWork': '2024MNRAS.535..471G',
             'ZTF': '2019PASP..131a8002B'}
 
 
@@ -854,7 +854,7 @@ def get_references(object_names=None):
         bibcodes[bibcodes == key] = cite_map[key]
 
     # Append Gomez et al. 2024 paper
-    bibcodes = np.append(bibcodes, '2024arXiv240707946G')
+    bibcodes = np.append(bibcodes, '2024MNRAS.535..471G')
 
     # Unique bibcodes
     bibcodes = np.unique(bibcodes)
