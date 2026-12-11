@@ -1,4 +1,4 @@
-# Data from Kumar et al. 2024 2024arXiv240318076K
+# Data from Kumar et al. 2024 2024MNRAS.531.3297K
 Name	Ep		Ep_err	Td		Td_err	Tp		Tp_err	Rp		Rp_err	Vexp	Vexp_err	mejecta	mejecta_err	Pspin	Pspin_err	B		B_err	chi
 1998bw	2.67	0.01	12.35	0.07	9.49	0.09	19.26	0.57	30.81	1.43		3.62	0.21		27.38	0.04		19.38	0.09	1.06
 2003dh	4.76	0.60	16.32	2.01	9.44	1.49	11.41	2.35	22.21	8.57		4.55	2.88		20.50	1.30		14.56	1.15	0.26
