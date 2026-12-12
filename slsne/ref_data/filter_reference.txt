@@ -538,3 +538,7 @@
       z     Copernico          --      AB   Generic    3631.00
       z     Copernico       AFOSC      AB   Generic    3631.00
       z     SkyMapper          --      AB   9120.25    3631.00
+      g         Rubin     LSSTCam      AB   4807.00    3631.00
+      r         Rubin     LSSTCam      AB   6221.00    3631.00
+      i         Rubin     LSSTCam      AB   7559.00    3631.00
+      z         Rubin     LSSTCam      AB   8680.00    3631.00
